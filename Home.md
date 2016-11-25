@@ -1,3 +1,3 @@
-# Clojure
+# Topics
 
-- http://www.saulshanabrook.com/tests-docs-and-deploys-for-clojure/
+- [Clojure](Clojure)

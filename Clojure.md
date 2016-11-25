@@ -1,6 +1,11 @@
 
 - http://www.saulshanabrook.com/tests-docs-and-deploys-for-clojure/
 
+## Online
+
+ - [TryClojure (Clojure REPL)](http://www.tryclj.com/)
+ - [Himera (ClojureScript REPL)](https://himera.herokuapp.com/index.html)
+
 ## Opinions
 
  - [2 Myths and 2 Facts about Clojure](http://blog.cognitect.com/blog/2015/9/21/2-myths-and-2-facts-about-clojure-that-change-everything)

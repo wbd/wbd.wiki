@@ -5,6 +5,10 @@
 
  - [TryClojure (Clojure REPL)](http://www.tryclj.com/)
  - [Himera (ClojureScript REPL)](https://himera.herokuapp.com/index.html)
+ - [repl.it](repl.it)
+
+## Manuals, Documentation, Books
+
  - [Clojure By Example](https://kimh.github.io/clojure-by-example)
 
 ## Opinions
